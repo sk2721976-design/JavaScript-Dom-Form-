@@ -30,6 +30,7 @@ Name.addEventListener("keypress",function(e)
 })
 email.addEventListener("keypress",function(e)
 {
+    submitbtn.disabled=false
     if(e.keyCode==13 && check==false)
     {
       check=true
@@ -42,6 +43,7 @@ email.addEventListener("keypress",function(e)
 })
 password.addEventListener("keypress",function(e)
 {
+    submitbtn.disabled=false
     if(e.keyCode==13 && check==false)
     {
       check=true
@@ -54,6 +56,7 @@ password.addEventListener("keypress",function(e)
 })
 Cpass.addEventListener("keypress",function(e)
 {
+    submitbtn.disabled=false
     if(e.keyCode==13 && check==false)
     {
       check=true
@@ -66,6 +69,7 @@ Cpass.addEventListener("keypress",function(e)
 })
 address.addEventListener("keypress",function(e)
 {
+    submitbtn.disabled=false
     if(e.keyCode==13 && check==false)
     {
       check=true
@@ -78,6 +82,7 @@ address.addEventListener("keypress",function(e)
 })
 contact.addEventListener("keypress",function(e)
 {
+    submitbtn.disabled=false
     if(e.keyCode==13 && check==false)
     {
       check=true
@@ -165,7 +170,8 @@ function showToast(message)
     duration:3000,
     position:"right",
         style: {
-            background: "linear-gradient(to right, #0e0e2a, #96c93d)",
+            color:"black",
+            background: "linear-gradient(to right, #5e5eec, #fffefe)",
         },
     }).showToast();
 
